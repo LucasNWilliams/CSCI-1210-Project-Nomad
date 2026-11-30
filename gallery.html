@@ -2,38 +2,117 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Gallery - Lex'd Up Nails</title>
-    <meta name="author" content="">
-    <meta name="date" content="">
-    <meta name="last revised" content="">
-    <meta name="description" content="">
-    <meta name="keywords" content="lex'd, up, nails, ">
+    <meta name="author" content="jonathan mingle">
+    <meta name="date" content="11/12/2026">
+    <meta name="last revised" content="11/16/2026">
+    <meta name="description" content="Gallery page for Lex'd Up Nails.">
+    <meta name="keywords" content="lex'd, up, nails, gallery">
     <link rel="stylesheet" href="css/main.css">
-
-    <!-- /.html
-        Author:         /
-        Date:           /
-        Last Revised:   /
-        Description:    /
+    <link rel="stylesheet" href="css/gallery.css">
+ 
+    <!-- gallery.html
+        Author:         jonathan mingle
+        Date:           11/12/2026
+        Last Revised:   11/16/2026
+        Description:    Gallery page for Lex'd Up Nails.
     -->
 </head>
-<body>
+<body class="gallery-page">
     <header>
-        <h1>Gallery</h1>
-        <nav>
+        
+        <img src="gallery photos/logo.png"
+        alt="Lex'd Up Nails logo"
+        class="header-logo"
+        width="160"
+        height="160"
+        >
+
+ 
+        <h1 class="gallery-heading">Gallery</h1>
+        <nav aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="contact.html">Contact</a>
             <a href="faq.html">FAQ</a>
             <a href="services.html">Services</a>
-            <a href="gallery.html">Gallery</a>
+            <a href="gallery.html" aria-current="page">Gallery</a>
             <a href="about.html">Meet Your Nail Tech</a>
         </nav>
     </header>
-    <main>
-        <section></section>
-    </main>
-    <footer></footer>
+    <main id="main-content" tabindex="-1">
+        <section class="gallery-intro" aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">A Look at Recent Sets</h2>
+            <p>Browse a collection of Lexxe's best work.</p>
+        </section>
+        <section class="gallery-section" aria-label="Photo gallery">
+            <div class="gallery-grid">
+ 
+                <figure class="gallery-item">
+                    <img src="gallery photos/gal1.jpg" alt="Pink French Perfection" width="600" height="600" loading="lazy">
+                    <figcaption>
+                        <h3 class="gallery-item-name">Pink French Perfection</h3>
+                        <p class="gallery-item-description">A take on the French manicure with delicate pink tips and a glossy, polished finish.</p>
+                    </figcaption>
+                </figure>
+ 
+                <figure class="gallery-item">
+                    <img src="gallery photos/gal2.jpg" alt="Glamorous Glitter Set" width="600" height="600" loading="lazy">
+                    <figcaption>
+                        <h3 class="gallery-item-name">Glamorous Glitter Set</h3>
+                        <p class="gallery-item-description">Sparkling glitter accents add eye-catching shine to a long, elegant set with a flawless finish.</p>
+                    </figcaption>
+                </figure>
+ 
+                <figure class="gallery-item">
+                    <img src="gallery photos/gal3.jpg" alt="Custom Nail Art" width="600" height="600" loading="lazy">
+                    <figcaption>
+                        <h3 class="gallery-item-name">Custom Nail Art</h3>
+                        <p class="gallery-item-description">Unique, personalized nail designs created to match your style and preferences.</p>
+                    </figcaption>
+                </figure>
+ 
+                <figure class="gallery-item">
+                    <img src="gallery photos/gal4.jpg" alt="Classic Halloween Set" width="600" height="600" loading="lazy">
+                    <figcaption>
+                        <h3 class="gallery-item-name">Classic Halloween Set</h3>
+                        <p class="gallery-item-description">A clean, modern coffin shape paired with a stylish color palette and Halloween-themed accents for a timeless salon look.</p>
+                    </figcaption>
+                </figure>
+ 
+                <figure class="gallery-item">
+                    <img src="gallery photos/gal5.jpg" alt="Soft Glam Nails" width="600" height="600" loading="lazy">
+                    <figcaption>
+                        <h3 class="gallery-item-name">Soft Glam Nails</h3>
+                        <p class="gallery-item-description">Neutral tones and subtle accents create a soft, elegant manicure that complements every occasion.</p>
+                    </figcaption>
+                </figure>
+ 
+                <figure class="gallery-item">
+                    <img src="gallery photos/gal6.jpg" alt="Statement Nail Design" width="600" height="600" loading="lazy">
+                    <figcaption>
+                        <h3 class="gallery-item-name">Statement Nail Design</h3>
+                        <p class="gallery-item-description">A confident mix of color and creative detail designed to stand out and complete the perfect set.</p>
+                    </figcaption>
+                </figure>
+ 
+            </div>
+        </section>
+<section class="gallery-contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Ready for your next appointment?</h2>
+            <p>Get in touch with Lexxe to discuss services, pricing, and availability.</p>
 
+            <img src="gallery photos/business-card-front.png"
+            alt="Lex'd Up Nails business card featuring the salon logo on a decorative pink background."
+            class="business-card"
+            width="1017"
+            height="582">
+
+            <a class="contact-link" href="contact.html">Contact Lexxe</a>
+        </section>
+    </main>
+    <footer><p>Lex'd Up Nails</p></footer>
+ 
     <script src="/js/w3c.js"></script>
 </body>
 </html>
