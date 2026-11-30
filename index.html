@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Lex'd Up Nails</title>
     <meta name="author" content="Lucas Williams">
     <meta name="date" content="2026-10-29">
@@ -36,6 +37,7 @@
             <a href="about.html">Meet Your Nail Tech</a>
         </nav>
     </header>
+
     <main>
         <section>
             <section class="description">
@@ -43,24 +45,38 @@
             </section>
 
             <section class="services">
-                <h2>Services</h2>
-                <div class="listings">
-                    <figure>
-                        <img src="images/placeholder.jpg" alt="placeholder image" class="service-img">
-                        <p>Manicures</p>
-                    </figure>
-                    <figure>
-                        <img src="images/placeholder.jpg" alt="placeholder image" class="service-img">
-                        <p>Nail Extensions</p>
-                    </figure>
-                    <figure>
-                        <img src="images/placeholder.jpg" alt="placeholder image" class="service-img">
-                        <p>Custom Nail Art</p>
-                    </figure>
+                <h2>Some Past Works</h2>
+                <div class="listings-container">
+                    <div class="listings">
+                        <img src="gallery%20photos/gal2.jpg" alt="Spooky and Scary Painted Nails " class="service-img">
+                        <img src="gallery%20photos/gal3.jpg" alt="Apple Painted Nails" class="service-img">
+                        <img src="gallery%20photos/gal1.jpg" alt="Glittery Pink and White Painted Nails" class="service-img">
+                        <img src="gallery%20photos/gal4.jpg" alt="Candy Corn and Spiderweb Painted Nails" class="service-img">
+                        <img src="gallery%20photos/gal5.jpg" alt="Kittens and Floral Pattern Painted Nails" class="service-img">
+                        <img src="images/services-mauve.jpg" alt="Mauve Painted Nails" class="service-img">
+                        <img src="gallery%20photos/gal6.jpg" alt="Floral Pattern Painted Nails" class="service-img">
+                    </div>
+
+                    <!-- Duplicate listing prevents abruptly restarting the scrolling of the elements -->
+                    <div class="listings" aria-hidden="true">
+                        <img src="gallery%20photos/gal2.jpg" alt="Spooky and Scary Painted Nails " class="service-img">
+                        <img src="gallery%20photos/gal3.jpg" alt="Apple Painted Nails" class="service-img">
+                        <img src="gallery%20photos/gal1.jpg" alt="Glittery Pink and White Painted Nails" class="service-img">
+                        <img src="gallery%20photos/gal4.jpg" alt="Candy Corn and Spiderweb Painted Nails" class="service-img">
+                        <img src="gallery%20photos/gal5.jpg" alt="Kittens and Floral Pattern Painted Nails" class="service-img">
+                        <img src="images/services-mauve.jpg" alt="Mauve Painted Nails" class="service-img">
+                        <img src="gallery%20photos/gal6.jpg" alt="Floral Pattern Painted Nails" class="service-img">
+                    </div>
                 </div>
 
-                <a href="services.html" class="button">See More</a>
+                <div class="links">
+                    <a href="services.html" class="button">View Services</a>
+
+                    <a href="gallery.html" class="gallery-link">More Images</a>
+                </div>
+
             </section>
+
             <section class="questions">
                 <h2>Have Questions?</h2>
                 <p>Check out some of my <a href="faq.html">Frequently Asked Questions</a>!</p>
@@ -72,7 +88,7 @@
             </section>
 
             <section class="about-me">
-                <h2>Want to Learn About Me?</h2>
+                <h2>Want to Learn More About Me?</h2>
                 <p>Visit the <a href="about.html">Meet Your Nail Tech page</a>!</p>
             </section>
         </section>
@@ -82,6 +98,6 @@
         <p>Lex'd Up Nails</p>
     </footer>
 
-<!--    <script src="/js/w3c.js"></script>-->
+    <script src="/js/w3c.js"></script>
 </body>
 </html>
