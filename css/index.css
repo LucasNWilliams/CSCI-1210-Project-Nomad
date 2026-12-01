@@ -43,7 +43,7 @@
 }
 
 
-main > section {
+main {
     --transparency-ratio: calc(500px / 35);
 
     margin: 0 auto;
