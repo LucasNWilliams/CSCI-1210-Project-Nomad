@@ -1,4 +1,4 @@
-.gallery-page { font-family: Arial, sans-serif; color: #432522; line-height: 1.6; }
+.gallery-page { font-family: Arial, sans-serif; color: #432522; }
 .gallery-page * { box-sizing: border-box; }
  
 /* ---------- Header (same as services page) ---------- */
@@ -24,15 +24,15 @@
     margin: 0 0 12px;
     text-align: center;
 }
-.gallery-page header h1 { margin: 0 0 12px; }
-.gallery-page nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; }
-.gallery-page nav a { color: white; padding: 6px; }
+/* .gallery-page header h1 { margin: 0 0 12px; } */
+/* .gallery-page nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; } */
+/* .gallery-page nav a { color: white; padding: 6px; } */
 .gallery-page nav a[aria-current="page"] { font-weight: bold; text-decoration-thickness: 3px; }
 .gallery-page a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 .gallery-page .skip-link { position: absolute; top: 8px; left: 8px; transform: translateY(-200%); background: white; color: var(--pink5); padding: 12px; z-index: 10; }
 .gallery-page .skip-link:focus { transform: none; }
  
-.gallery-page main { max-width: 1100px; margin: auto; padding: 24px 16px; }
+.gallery-page main { max-width: 1100px; margin: auto; padding: 24px 16px; line-height: 1.6; }
 .gallery-page main h2 { color: var(--pink5); line-height: 1.25; margin-top: 0; }
 .gallery-page main h3 { font-size: 1.1rem; margin: 0 0 4px; color: var(--pink5); }
 .gallery-page main p { margin-top: 0; }

@@ -108,7 +108,6 @@ main > section {
     }
 
     .services {
-        min-width: 100%;
         padding-bottom: 5rem;
         overflow: hidden;
 
@@ -167,18 +166,5 @@ main > section {
 
     .questions {
         padding-top: 15px;
-    }
-}
-
-
-footer {
-    padding: 16px;
-
-    text-align: center;
-    background: var(--pink5);
-    color: white;
-
-    p {
-        margin: 0;
     }
 }
