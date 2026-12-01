@@ -1,25 +1,25 @@
 /* Services page only: shared colors come from main.css. */
-.services-page { font-family: Arial, sans-serif; color: #432522; line-height: 1.6; }
+.services-page { font-family: Arial, sans-serif; color: #432522; }
 .services-page * { box-sizing: border-box; }
 
-.services-page header {
-    background-color: var(--pink5);
+/*.services-page header {*/
+/*    background-color: var(--pink5);*/
 
-    background-image: 
-        linear-gradient(
-            rgba(60, 20, 20, 0.55),
-            rgba(60, 20, 20, 0.55)
-        ),
-        url("../images/header-background.png");
+/*    background-image: */
+/*        linear-gradient(*/
+/*            rgba(60, 20, 20, 0.55),*/
+/*            rgba(60, 20, 20, 0.55)*/
+/*        ),*/
+/*        url("../images/header-background.png");*/
 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+/*    background-size: cover;*/
+/*    background-position: center;*/
+/*    background-repeat: no-repeat;*/
 
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
-}
+/*    color: white;*/
+/*    text-align: center;*/
+/*    padding: 40px 20px;*/
+/*}*/
 
 
 .services-page .business-card {
@@ -32,14 +32,14 @@
 }
 
 
-.services-page header h1 { margin: 0 0 12px; }
-.services-page nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; }
-.services-page nav a { color: white; padding: 6px; }
-.services-page nav a[aria-current="page"] { font-weight: bold; text-decoration-thickness: 3px; }
+/*.services-page header h1 { margin: 0 0 12px; }*/
+/*.services-page nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; }*/
+/*.services-page nav a { color: white; padding: 6px; }*/
+/*.services-page nav a[aria-current="page"] { font-weight: bold; text-decoration-thickness: 3px; }*/
 .services-page a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 .services-page .skip-link { position: absolute; top: 8px; left: 8px; transform: translateY(-200%); background: white; color: var(--pink5); padding: 12px; z-index: 10; }
 .services-page .skip-link:focus { transform: none; }
-.services-page main { max-width: 1100px; margin: auto; padding: 24px 16px; }
+.services-page main { max-width: 1100px; margin: auto; padding: 24px 16px; line-height: 1.6; }
 .services-page main h2 { color: var(--pink5); line-height: 1.25; margin-top: 0; }
 .services-page main h3 { font-size: 1.1rem; margin-bottom: 4px; }
 .services-page main p { margin-top: 0; }

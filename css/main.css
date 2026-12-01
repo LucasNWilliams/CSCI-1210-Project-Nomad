@@ -9,41 +9,38 @@
 }
 
 body {
-    font-size: 1em;
     background: var(--pink1);
     margin: 0;
-    font-family: Arial, sans-serif; 
-    color: #432522; 
-    line-height: 1.6;
+    font-family: 'Arial', sans-serif;
 }
 nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1rem 2rem;
-  border-radius: 10px;
-  gap: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    gap: 10px;
 }
 nav a {
-  color: white;
-  background-color: var(--pink4);
-  border-radius: 10px;
-  padding: 15px;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: clamp(0.875rem, 1.5vw, 1.125rem);
-  transition: color 0.3s ease;
-  display: flex;
-  flex: 1 1 auto;
-  min-width: 0;
-  overflow: hidden;
-  white-space: nowrap;
-  text-align: center;
-  justify-content: center;
+    color: white;
+    background-color: var(--pink4);
+    border-radius: 10px;
+    padding: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: clamp(0.875rem, 1.5vw, 1.125rem);
+    transition: color 0.3s ease;
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-align: center;
+    justify-content: center;
 }
 nav a:hover {
-  color: var(--pink2);
-  background-color: var(--pink5);
+    color: var(--pink2);
+    background-color: var(--pink5);
 
 }
 header {
@@ -55,12 +52,24 @@ header {
     color:white;
     font-size: 1.25rem;
     scroll-margin-top: 100px;
+    font-family: "Times New Roman", serif;
 }
+
+hr {
+    border: 0;
+
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, white, transparent);
+    margin: 0;
+    background-color:var(--pink4)
+}
+
 div.header {
     display: flex;
     align-items: center;
     gap: 25px;
 }
+
 .content-row {
     display: flex;
     flex-direction: row;
@@ -68,145 +77,60 @@ div.header {
     justify-content: space-between;
     gap: 10px;
 }
+
 text-column {
     flex: 1;
 }
-hr {
-    border: 0;
-    
-    height: 2px;
-    background-image: linear-gradient(to right, transparent, white, transparent);
-    margin: 0;
-    background-color:var(--pink4)
-}
+
 .secondary {
     background-color: var(--pink1);
 }
 
 main {
-    padding: 20px;
-    margin: 0 auto;
-    margin-top: 50px;
+    margin: 50px auto 0;
     align-items: center;
     justify-content: space-between;
 }
-h2 {
-    font-size: 2rem;
-    margin-bottom: 20px;
-    color: var(--pink5);
-}
-img.right {
-    display: flex;
-    width: 45%;
-    float: right;
-    max-width: 50%;
-    height: auto;
-    margin-top: 20px;
-    border-radius: 15px;
-    flex-shrink: 0;
-}
-p {
-    font-size: 1.25rem;
-    display: flex;
-    flex: 1;
-    line-height: 1.5;
-    background-color: var(--pink2);
-    border-radius: 15px;
-    padding: 15px;
-    min-width: 0;
-    font-family: 'Arial', sans-serif;  
-}
-h3 {
-    font-size: 1.5rem;
-    margin-bottom: 10px;
-    color: var(--pink4);
-}
 
-header {
-    background-color: var(--pink5);
-    min-height: 220px; 
-
-    background-image: 
-        linear-gradient(
-            rgba(60, 20, 20, 0.55),
-            rgba(60, 20, 20, 0.55)
-        ),
-        url("../images/header-background.png");
-
-
-    mask-image: linear-gradient(to bottom, black 90%, transparent 97%);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
-
-    h1 { margin: 0 0 12px; }
-    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; }
-    nav a { color: white; padding: 6px; }
-    nav a[aria-current="page"] { font-weight: bold; text-decoration-thickness: 3px; }
-
-}
-
-/* TODO Update when header background is added */
-/* header { */
-    background-image: linear-gradient(transparent 50%, var(--pink1) 50%), url(CSCI-1210-Project-Nomad/images/other/texture.jpg);
-    background-size: cover;
-    background-position: center;
-} */
-
-/* FAQ Page */
-
-.faq {
-    max-width: 1200px;
-    margin: 30px auto;
-    padding: 20px;
-}
-
-.faq h2 {
-    text-align: center;
-    color: var(--pink5);
+h2, h3 {
     font-family: "Times New Roman", serif;
-    font-size: 32px;
 }
 
-.faq > p {
-    text-align: center;
-    font-family: Arial, sans-serif;
-    font-size: 20px;
-    color: var(--pink5);
-    margin-bottom: 30px;
-}
-
-.faq details {
-    background-color: var(--pink2);
-    border-radius: 15px;
-    margin-bottom: 20px;
+.about {
     padding: 20px;
-}
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        color: var(--pink5);
 
-.faq summary {
-    font-family: "Times New Roman", serif;
-    font-weight: bold;
-    font-size: 22px;
-    color: var(--pink5);
-    cursor: pointer;
-}
+        font-family: "Times New Roman", serif;
+    }
+    img.right {
+        display: flex;
+        width: 45%;
+        float: right;
+        max-width: 50%;
+        height: auto;
+        margin-top: 20px;
+        border-radius: 15px;
+        flex-shrink: 0;
+    }
 
-.faq details:hover {
-    background-color: var(--pink3);
-}
+    p {
+        font-size: 1.25rem;
+        display: flex;
+        flex: 1;
+        line-height: 1.5;
+        background-color: var(--pink2);
+        border-radius: 15px;
+        padding: 15px;
+        min-width: 0;
+    }
+    h3 {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+        color: var(--pink4);
 
-.faq details[open] {
-    background-color: var(--pink2);
-}
-
-.faq details p,
-.faq details li {
-    font-family: Arial, sans-serif;
-    font-size: 20px;
-    color: black;
-    line-height: 1.5;
+        font-family: "Times New Roman", serif;
+    }
 }

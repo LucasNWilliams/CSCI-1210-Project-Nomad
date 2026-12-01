@@ -2,24 +2,24 @@
 .gallery-page * { box-sizing: border-box; }
  
 /* ---------- Header (same as services page) ---------- */
-.gallery-page header {
-    background-color: var(--pink5);
- 
-    background-image:
-        linear-gradient(
-            rgba(60, 20, 20, 0.55),
-            rgba(60, 20, 20, 0.55)
-        ),
-        url("../gallery photos/header-background.png");
- 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
- 
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
-}
+/*.gallery-page header {*/
+/*    background-color: var(--pink5);*/
+/* */
+/*    background-image:*/
+/*        linear-gradient(*/
+/*            rgba(60, 20, 20, 0.55),*/
+/*            rgba(60, 20, 20, 0.55)*/
+/*        ),*/
+/*        url("../gallery photos/header-background.png");*/
+/* */
+/*    background-size: cover;*/
+/*    background-position: center;*/
+/*    background-repeat: no-repeat;*/
+/* */
+/*    color: white;*/
+/*    text-align: center;*/
+/*    padding: 40px 20px;*/
+/*}*/
 .gallery-heading {
     margin: 0 0 12px;
     text-align: center;
