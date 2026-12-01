@@ -1,0 +1,137 @@
+:root {
+    /* CSS Variables */
+    /* Use var(variable-name) to use (see background in body)  */
+    --pink1: #FFDDDB;
+    --pink2: #FFAFAB;
+    --pink3: #FF908A;
+    --pink4: #DF6B65;
+    --pink5: #833834;
+}
+
+body {
+    background: var(--pink1);
+    margin: 0;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  gap: 10px;
+}
+nav a {
+  color: white;
+  background-color: var(--pink4);
+  border-radius: 10px;
+  padding: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: clamp(0.875rem, 1.5vw, 1.125rem);
+  transition: color 0.3s ease;
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-align: center;
+  justify-content: center;
+}
+nav a:hover {
+  color: var(--pink2);
+  background-color: var(--pink5);
+
+}
+header {
+    background-image: linear-gradient(transparent 80%, var(--pink1) 100%), url('/CSCI-1210-Project-Nomad/images/darktexturefade.jpg');
+    background-size: cover;
+    background-position: center;
+    height:120px;
+    padding: 0;
+    color:white;
+    font-size: 1.25rem;
+    scroll-margin-top: 100px;
+}
+div.header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+hr {
+    border: 0;
+    
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, white, transparent);
+    margin: 0;
+    background-color:var(--pink4)
+}
+
+.content-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+}
+text-column {
+    flex: 1;
+}
+
+.secondary {
+    background-color: var(--pink1);
+}
+
+main {
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+img.right {
+    display: flex;
+    width: 45%;
+    float: right;
+    max-width: 50%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 15px;
+    flex-shrink: 0;
+}
+p {
+    font-size: 1.25rem;
+    display: flex;
+    flex: 1;
+    line-height: 1.5;
+    background-color: var(--pink2);
+    border-radius: 15px;
+    padding: 15px;
+    min-width: 0;
+    font-family: 'Arial', sans-serif;
+    
+}
+.container {
+    display:flex;
+    align-items: stretch;
+    gap:15px
+}
+.flex-divider{
+    border: none;
+    background-color: var(--pink1);
+    border-left: 4px dotted var(--pink4);
+    margin: 20px;
+    height: auto;
+}
+h3 {
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+    color: var(--pink4);
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--pink5);
+}
