@@ -53,7 +53,7 @@ nav a:hover {
 
 }
 header {
-    background-image: linear-gradient(transparent 80%, var(--pink1) 100%), url('../images/darktexturefade.jpg');
+    background-image: linear-gradient(transparent 45%, var(--pink1) 60%), url('../images/darktexturefade.jpg');
     background-size: cover;
     background-position: center;
     min-height:120px;
@@ -104,46 +104,6 @@ main {
 
 h2, h3 {
     font-family: "Times New Roman", serif;
-}
-
-.about {
-    padding: 20px;
-    h2 {
-        font-size: 2rem;
-        margin-bottom: 20px;
-        color: var(--pink5);
-
-        font-family: "Times New Roman", serif;
-    }
-
-    img.right {
-        display: flex;
-        width: 45%;
-        float: right;
-        max-width: 50%;
-        height: auto;
-        margin-top: 20px;
-        border-radius: 15px;
-        flex-shrink: 0;
-    }
-
-    p {
-        font-size: 1.25rem;
-        display: flex;
-        flex: 1;
-        line-height: 1.5;
-        background-color: var(--pink2);
-        border-radius: 15px;
-        padding: 15px;
-        min-width: 0;
-    }
-    h3 {
-        font-size: 1.5rem;
-        margin-bottom: 10px;
-        color: var(--pink4);
-
-        font-family: "Times New Roman", serif;
-    }
 }
 
 footer {

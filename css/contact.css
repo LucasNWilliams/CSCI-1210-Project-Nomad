@@ -1,31 +1,12 @@
 /*
-	Author:	        Teresa Rodriguez-Acosta		
-	Date:			2026-11-17	
+	Author:	        Teresa Rodriguez-Acosta
+	Date:			2026-11-17
     Last Revised:   2026-11-25
 	Description:	CSS sheet for Contact page for Lex'd Up Nails
 */
 
 .contact-page {font-family: 'Times New Roman', Times, serif; color: #432522; }
 .contact-page * {box-sizing: border-box; }
-
-/* .contact-page header { 
-    background-image: url("../images/imageheader.png");
-
-	min-height: 3px;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    
-    color: white;
-    text-align: left;
-    padding: 10px 20px;
-} */
-
-/* * {
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
-} */
 
 .header-lexxe {
 	text-align: left;
@@ -52,51 +33,6 @@
 	height: 100px;
 }
 
-/* nav {
-	width: 100%;
-}
-
-nav ul {
-	display: flex;
-	list-style: none;
-	width: 100%;
-	gap: 8px;
-}
-
-nav li {
-	flex: 1;
-}
-
-nav a {
-	display: block;
-	padding: 10px;
-	text-align: center;
-	text-decoration: none;
-	background-color: var(--pink3);
-    color: white;
-	border: 1px solid var(--pink3);
-    font-family: 'Times New Roman', Times, serif;
-}
-
-nav a:link,
-nav a:visited {
-    margin-right: 5px;          
-    border-radius: 5px;
-    text-align: center;
-    text-decoration: none;
-    position: relative;
-    left: 10px;
-    top: -25px;
-}
-
-nav a:hover,
-nav a:active,
-.current {
-    color: var(--pink5);                     /* These pseudo classes make the display of the anchor elements change when the user hovers the mouse over or clicks on the links */
-/*  border-bottom: 4px solid var(--pink5); 
-} */
-
-
 main {
 	line-height: 1.6;
 
@@ -104,7 +40,7 @@ main {
 		width: 800px;
 		margin: 25px auto;
 		padding: 20px;
-		border: var(--pink1); 
+		border: var(--pink1);
 	}
 }
 
@@ -132,12 +68,3 @@ p {
 	font-family: 'Times New Roman', Times, serif;
 	text-align: center;
 }
-
-/* footer {
-	clear: both;
-	line-height: 2em;
-	margin: 0 auto;
-	background-color: var(--pink5);
-	color: var(--pink1);
-	text-align: center;
-} */
