@@ -8,6 +8,10 @@
     --pink5: #833834;
 }
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     background: var(--pink1);
     margin: 0;
@@ -155,5 +159,15 @@ footer {
 
     p {
         margin: 0;
+    }
+}
+
+@media screen and (width < 700px) {
+    nav {
+        flex-direction: column;
+
+        a {
+            width: 100%;
+        }
     }
 }

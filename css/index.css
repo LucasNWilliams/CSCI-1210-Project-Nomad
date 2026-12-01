@@ -104,10 +104,41 @@ main > section {
     }
 
     .description {
-        min-height: 80vh;
+        min-height: 40vh;
     }
 
     .services {
+        min-height: 60vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        ul {
+            width: fit-content;
+            padding-left: 0;
+
+            list-style: none;
+
+            font-size: 1.5em;
+            line-height: 1.6;
+            font-style: italic;
+
+        }
+
+        a {
+            display: inline;
+            width: fit-content;
+
+            margin: 1.5rem auto 1rem auto;
+
+            text-align: center;
+            font-size: 1.25rem;
+
+        }
+    }
+
+    .past-work {
         padding-bottom: 5rem;
         overflow: hidden;
 
