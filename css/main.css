@@ -53,7 +53,7 @@ nav a:hover {
 
 }
 header {
-    background-image: linear-gradient(transparent 45%, var(--pink1) 60%), url('../images/darktexturefade.jpg');
+    background-image: linear-gradient(transparent 45%, var(--pink1) 60%), url('../global_images/darktexturefade.jpg');
     background-size: cover;
     background-position: center;
     min-height:120px;
