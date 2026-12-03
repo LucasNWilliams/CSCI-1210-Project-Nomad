@@ -93,10 +93,6 @@ div.header {
     gap: 10px;
 }
 
-text-column {
-    flex: 1;
-}
-
 .secondary {
     background-color: var(--pink1);
 }
