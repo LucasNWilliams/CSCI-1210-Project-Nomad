@@ -1,3 +1,138 @@
+:root {
+    /* CSS Variables */
+    /* Use var(variable-name) to use (see background in body)  */
+    --pink1: #FFDDDB;
+    --pink2: #FFAFAB;
+    --pink3: #FF908A;
+    --pink4: #DF6B65;
+    --pink5: #833834;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--pink1);
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    gap: 10px;
+}
+nav a {
+    color: white;
+    background-color: var(--pink4);
+    border-radius: 10px;
+    padding: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: clamp(0.875rem, 1.5vw, 1.125rem);
+    transition: color 0.3s ease;
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-align: center;
+    justify-content: center;
+}
+nav a:hover {
+    color: var(--pink2);
+    background-color: var(--pink5);
+
+}
+header {
+    background-image: linear-gradient(transparent 45%, var(--pink1) 60%), url('../global_images/darktexturefade.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height:120px;
+    height: auto;
+    padding: 0;
+    color:white;
+    font-size: 1.25rem;
+    scroll-margin-top: 100px;
+    font-family: "Times New Roman", serif;
+}
+
+header img {
+    width: 120px;
+    height: auto
+}
+
+hr {
+    border: 0;
+
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, white, transparent);
+    margin: 0;
+    background-color:var(--pink4)
+}
+
+div.header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.content-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.secondary {
+    background-color: var(--pink1);
+}
+
+main {
+    margin: 50px auto 0;
+    flex: 1;
+    max-width: 100%;
+}
+
+h2, h3 {
+    font-family: "Times New Roman", serif;
+}
+
+footer {
+    padding: 16px;
+
+    text-align: center;
+    background: var(--pink5);
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    p {
+        margin: 0;
+    }
+}
+
+@media screen and (width < 700px) {
+    nav {
+        flex-direction: column;
+
+        a {
+            width: 100%;
+        }
+    }
+}
+
 main {
     padding: 20px;
     margin: 0 auto;
