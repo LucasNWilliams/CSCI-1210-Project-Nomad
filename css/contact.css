@@ -1,0 +1,70 @@
+/*
+	Author:	        Teresa Rodriguez-Acosta
+	Date:			2026-11-17
+    Last Revised:   2026-11-25
+	Description:	CSS sheet for Contact page for Lex'd Up Nails
+*/
+
+.contact-page {font-family: 'Times New Roman', Times, serif; color: #432522; }
+.contact-page * {box-sizing: border-box; }
+
+.header-lexxe {
+	text-align: left;
+	color: white;
+}
+
+.header-questions {
+	text-align: center;
+	color: var(--pink5);
+	padding-top: 30px;
+}
+
+.textnextto-logo {
+	display: flex;
+	align-items: center; /* vertically centers text with logo */
+	gap: 12px;
+	padding: 10px 20px;
+}
+
+.logo {
+	display: block;
+	float: left;
+	margin: 0px 15px 0px 0px;
+	height: 100px;
+}
+
+main {
+	line-height: 1.6;
+
+	div {
+		width: 800px;
+		margin: 25px auto;
+		padding: 20px;
+		border: var(--pink1);
+	}
+}
+
+/* below this is for the email and phone number text */
+.med {
+	width: 600px;
+    font-size: 1.5rem;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.pink-bg {
+    background-color: var(--pink2);
+	color: var(--pink5);
+}
+
+.decorate {
+	border-radius: 20px;
+	border-color: var(--pink3);
+	border-style: solid;
+	border-width: 2px;
+}
+
+p {
+	font-family: 'Times New Roman', Times, serif;
+	text-align: center;
+}
